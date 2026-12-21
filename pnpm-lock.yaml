@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@konopskidev/ui':
-        specifier: 0.13.3
-        version: 0.13.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(lucide-react@1.91.0(@types/react@19.3.4)(react@19.3.1))(next-themes@0.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)
+        specifier: 0.15.1
+        version: 0.15.1(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(lucide-react@1.91.0(@types/react@19.3.4)(react@19.3.1))(next-themes@0.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)
       '@tailwindcss/postcss':
         specifier: 4.3.5
         version: 4.3.5
@@ -923,8 +923,8 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@konopskidev/ui@0.13.3':
-    resolution: {integrity: sha512-G1Wi50Du/onIhNNBTB4yx1MH5l8w6ALNpnRlFL+AYCv4QDEISAexJ2ljo+/vk3/LffYGKuVnWC1i2f7Nc4C+ww==}
+  '@konopskidev/ui@0.15.1':
+    resolution: {integrity: sha512-LasP+lQCFve/88gtxsaQg4/8M3GHIuqkOakf6ABhKmiai9NeJ6w8C4vaamaX3Wer3YB3nB6rpvuXC1wU2PP2Gg==}
     engines: {node: '>=20'}
     peerDependencies:
       '@base-ui/react': ^1.9.0
@@ -5504,7 +5504,7 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@konopskidev/ui@0.13.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(lucide-react@1.91.0(@types/react@19.3.4)(react@19.3.1))(next-themes@0.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)':
+  '@konopskidev/ui@0.15.1(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(lucide-react@1.91.0(@types/react@19.3.4)(react@19.3.1))(next-themes@0.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)':
     dependencies:
       class-variance-authority: 0.7.1
       cn: 0.5.2
